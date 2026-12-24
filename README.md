@@ -1,4 +1,4 @@
-# Fristian Boas Nathaniel
+# Fristian Boas
 
 Computer Engineering student at Universitas Brawijaya. Building embedded systems, autonomous drones, and modern web applications.
 
